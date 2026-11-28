@@ -52,3 +52,11 @@ Pour les créateurs de contenu et les personnes chargées de la saisie des donn�
 | **Champ Galerie (Gallery)** (Gestion multi-images)                         |     ❌      |   ✅    |
 | **Pages d'Options (Options Pages)** (Champs globaux : Header/Footer)       |     ❌      |   ✅    |
 | **Blocs Gutenberg (ACF Blocks)** (Création de blocs en PHP)                |     ❌      |   ✅    |
+
+## 🔗 5. Intégration avec Elementor Pro
+
+ACF et Elementor Pro fonctionnent ensemble sans avoir besoin de coder grâce aux **Balises Dynamiques (Dynamic Tags)** :
+
+- **Textes / Titres / Boutons** : Cliquer sur l'icône _Base de données (cylindre)_ > **ACF Field** > Sélectionner la clé du champ.
+- **Images / Arrière-plans** : Choisir **ACF Image Field** dans les options dynamiques de l'image.
+- **Loop Grid (Elementor Pro)** : Créer un modèle de carte dynamique qui affiche les champs ACF de chaque élément d'un _Custom Post Type_ (ex: grille d'agents immobiliers avec leur photo, téléphone et secteur).
