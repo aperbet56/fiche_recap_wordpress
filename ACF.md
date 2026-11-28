@@ -39,3 +39,16 @@ Transformer WordPress en un véritable système de gestion de contenu ne se limi
 ### Simplement beau et intentionnellement accessible
 
 Pour les créateurs de contenu et les personnes chargées de la saisie des données, l’expérience utilisateur/utilisatrice est aussi intuitive que possible, tout en s’intégrant parfaitement à l’expérience native de WordPress. Les normes d’accessibilité sont régulièrement révisées et appliquées, ce qui permet à ACF de donner les moyens d’agir au plus grand nombre.
+
+## 4. ⚖️ Version Gratuite vs ACF Pro
+
+| Fonctionnalités                                                            | ACF Gratuit | ACF Pro |
+| :------------------------------------------------------------------------- | :---------: | :-----: |
+| **Champs de base** (Texte, Nombre, Image, Fichier, WYSIWYG)                |     ✅      |   ✅    |
+| **Champs relationnels** (Lien, Objet de publication, Taxonomie)            |     ✅      |   ✅    |
+| **Custom Post Types (CPT) & Taxonomies** (Interface intégrée)              |     ✅      |   ✅    |
+| **Champ Répéteur (Repeater)** (Listes dynamiques répétables)               |     ❌      |   ✅    |
+| **Contenu Flexible (Flexible Content)** (Constructeur de blocs sur mesure) |     ❌      |   ✅    |
+| **Champ Galerie (Gallery)** (Gestion multi-images)                         |     ❌      |   ✅    |
+| **Pages d'Options (Options Pages)** (Champs globaux : Header/Footer)       |     ❌      |   ✅    |
+| **Blocs Gutenberg (ACF Blocks)** (Création de blocs en PHP)                |     ❌      |   ✅    |
