@@ -21,3 +21,9 @@ Depuis votre tableau de bord WordPress :
 3.  Activez Advanced Custom Fields à partir de la page des extensions
 4.  Cliquez sur le nouvel élément de menu « ACF » et créez votre premier groupe de champs personnalisés, ou enregistrez un type de publication personnalisé ou une taxonomie.
 5.  Read the documentation to get started
+
+## 3. 🚀 Fonctionnalités
+
+### Ajoutez-les n’importe où.
+
+Des champs peuvent être ajoutés partout dans WordPress, les publications, les pages, les utilisateurs/utilisatrices, les termes de taxonomie, les médias, les commentaires et même les pages d’options personnalisées ! Il ne pourrait pas être plus simple de structurer l’expérience de création de contenu WordPress.
