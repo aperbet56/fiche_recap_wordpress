@@ -11,3 +11,13 @@ ACF repose sur une logique simple en trois étapes :
 2. **Champs (Fields)** : Les données à saisir, chacune ayant un **Label** (affiché dans l'admin) et un **Nom / Slug** (utilisé dans le code, ex: `prix_promo`).
 
 3. **Règles de localisation (Location Rules)** : Les conditions qui déterminent où le groupe de champs s'affiche dans l'administration WordPress (ex: _Type de publication est égal à "Réalisation"_).
+
+## 2. Installation
+
+Depuis votre tableau de bord WordPress :
+
+1.  Allez sur Extensions > Ajouter
+2.  Recherchez « Advanced Custom Fields » ou « ACF »
+3.  Activez Advanced Custom Fields à partir de la page des extensions
+4.  Cliquez sur le nouvel élément de menu « ACF » et créez votre premier groupe de champs personnalisés, ou enregistrez un type de publication personnalisé ou une taxonomie.
+5.  Read the documentation to get started
