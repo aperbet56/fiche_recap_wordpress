@@ -27,3 +27,7 @@ Depuis votre tableau de bord WordPress :
 ### Ajoutez-les n’importe où.
 
 Des champs peuvent être ajoutés partout dans WordPress, les publications, les pages, les utilisateurs/utilisatrices, les termes de taxonomie, les médias, les commentaires et même les pages d’options personnalisées ! Il ne pourrait pas être plus simple de structurer l’expérience de création de contenu WordPress.
+
+### Affichez-les partout
+
+Chargez et affichez vos valeurs de champs personnalisés dans n’importe quel fichier de modèle de thème grâce à nos fonctions simples et conviviales pour les développeurs/développeuses ! Que vous ayez besoin d’afficher une valeur unique ou de générer du contenu basé sur une requête plus complexe, les fonctions prêtes à l’emploi d’ACF font de la création de modèles un rêve pour les développeurs/développeuses de tous niveaux.
