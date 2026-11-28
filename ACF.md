@@ -63,4 +63,12 @@ ACF et Elementor Pro fonctionnent ensemble sans avoir besoin de coder grâce aux
 
 > ⚠️ **Limitation native** : Les champs complexes d'ACF Pro (_Répéteur_, _Contenu Flexible_, _Galerie_) ne sont pas pris en charge nativement par Elementor. Il faut utiliser une extension tierce (comme **Dynamic.ooo**, **Ele Custom Skin** ou **JetEngine**) ou créer un **Shortcode PHP**.
 
-## 6. ⚡ Bonnes Pratiques & Performance
+## 6. ⚡ Bonnes Pratiques & Performances
+
+1. **Format de retour des images** : Toujours régler le format de retour d'un champ Image sur **ID de l'image** (ou URL) plutôt que _Tableau (Array)_ pour limiter les requêtes en base de données.
+
+2. **Synchronisation JSON (Local JSON)** : Créer un dossier `/acf-json/` à la racine du thème actif. ACF y sauvegardera automatiquement la configuration des champs, ce qui accélère le site et facilite le versionning (Git).
+
+3. **Nommage rigoureux** : Utiliser des préfixes clairs pour vos noms de champs afin d'éviter les conflits (ex: `projet_client`, `projet_date`, `projet_url`).
+
+4. **Ne pas surcharger** : Ne créez pas de champs ACF pour des éléments purement esthétiques qui relèvent du design (couleurs de bordure, marges) ; réservez ACF aux **données métier**.
