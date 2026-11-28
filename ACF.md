@@ -35,3 +35,7 @@ Chargez et affichez vos valeurs de champs personnalisés dans n’importe quel f
 ### Tout contenu, rapidement
 
 Transformer WordPress en un véritable système de gestion de contenu ne se limite pas aux champs personnalisés. La création de nouveaux types de publications et de taxonomies personnalisés est une partie essentielle de la construction de sites WordPress personnalisés. L’enregistrement des types de publications et des taxonomies est maintenant possible directement dans l’interface d’ACF, ce qui accélère le flux de travail de modélisation du contenu sans avoir à toucher au code ou à utiliser une autre extension.
+
+### Simplement beau et intentionnellement accessible
+
+Pour les créateurs de contenu et les personnes chargées de la saisie des données, l’expérience utilisateur/utilisatrice est aussi intuitive que possible, tout en s’intégrant parfaitement à l’expérience native de WordPress. Les normes d’accessibilité sont régulièrement révisées et appliquées, ce qui permet à ACF de donner les moyens d’agir au plus grand nombre.
