@@ -72,3 +72,5 @@ ACF et Elementor Pro fonctionnent ensemble sans avoir besoin de coder grâce aux
 3. **Nommage rigoureux** : Utiliser des préfixes clairs pour vos noms de champs afin d'éviter les conflits (ex: `projet_client`, `projet_date`, `projet_url`).
 
 4. **Ne pas surcharger** : Ne créez pas de champs ACF pour des éléments purement esthétiques qui relèvent du design (couleurs de bordure, marges) ; réservez ACF aux **données métier**.
+
+## 7. 🔗 Ressources Officielles
