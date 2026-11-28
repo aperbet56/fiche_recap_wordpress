@@ -12,7 +12,7 @@ ACF repose sur une logique simple en trois étapes :
 
 3. **Règles de localisation (Location Rules)** : Les conditions qui déterminent où le groupe de champs s'affiche dans l'administration WordPress (ex: _Type de publication est égal à "Réalisation"_).
 
-## 2. Installation
+## 2. ⚙️ Installation
 
 Depuis votre tableau de bord WordPress :
 
