@@ -76,3 +76,7 @@ ACF et Elementor Pro fonctionnent ensemble sans avoir besoin de coder grâce aux
 ## 7. 🔗 Ressources Officielles
 
 Plus de 10 ans de contribution active de la part de la communauté et un engagement permanent pour optimiser la documentation implique vous que vous serez en mesure de trouver les conseils dont vous avez besoin pour construire ce que vous voulez.
+
+- [Documentation Officielle ACF](https://advancedcustomfields.com)
+- [Référence des Types de Champs](https://advancedcustomfields.com#field-types)
+- [Intégration ACF & Elementor (Guide Officiel)](https://elementor.com)
