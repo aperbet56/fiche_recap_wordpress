@@ -24,10 +24,14 @@ Depuis votre tableau de bord WordPress :
 
 ## 3. 🚀 Fonctionnalités
 
-### Ajoutez-les n’importe où.
+### Ajoutez-les n’importe où
 
 Des champs peuvent être ajoutés partout dans WordPress, les publications, les pages, les utilisateurs/utilisatrices, les termes de taxonomie, les médias, les commentaires et même les pages d’options personnalisées ! Il ne pourrait pas être plus simple de structurer l’expérience de création de contenu WordPress.
 
 ### Affichez-les partout
 
 Chargez et affichez vos valeurs de champs personnalisés dans n’importe quel fichier de modèle de thème grâce à nos fonctions simples et conviviales pour les développeurs/développeuses ! Que vous ayez besoin d’afficher une valeur unique ou de générer du contenu basé sur une requête plus complexe, les fonctions prêtes à l’emploi d’ACF font de la création de modèles un rêve pour les développeurs/développeuses de tous niveaux.
+
+### Tout contenu, rapidement
+
+Transformer WordPress en un véritable système de gestion de contenu ne se limite pas aux champs personnalisés. La création de nouveaux types de publications et de taxonomies personnalisés est une partie essentielle de la construction de sites WordPress personnalisés. L’enregistrement des types de publications et des taxonomies est maintenant possible directement dans l’interface d’ACF, ce qui accélère le flux de travail de modélisation du contenu sans avoir à toucher au code ou à utiliser une autre extension.
