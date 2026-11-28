@@ -53,7 +53,7 @@ Pour les créateurs de contenu et les personnes chargées de la saisie des donn�
 | **Pages d'Options (Options Pages)** (Champs globaux : Header/Footer)       |     ❌      |   ✅    |
 | **Blocs Gutenberg (ACF Blocks)** (Création de blocs en PHP)                |     ❌      |   ✅    |
 
-## 🔗 5. Intégration avec Elementor Pro
+## 5. 🔗 Intégration avec Elementor Pro
 
 ACF et Elementor Pro fonctionnent ensemble sans avoir besoin de coder grâce aux **Balises Dynamiques (Dynamic Tags)** :
 
@@ -62,3 +62,5 @@ ACF et Elementor Pro fonctionnent ensemble sans avoir besoin de coder grâce aux
 - **Loop Grid (Elementor Pro)** : Créer un modèle de carte dynamique qui affiche les champs ACF de chaque élément d'un _Custom Post Type_ (ex: grille d'agents immobiliers avec leur photo, téléphone et secteur).
 
 > ⚠️ **Limitation native** : Les champs complexes d'ACF Pro (_Répéteur_, _Contenu Flexible_, _Galerie_) ne sont pas pris en charge nativement par Elementor. Il faut utiliser une extension tierce (comme **Dynamic.ooo**, **Ele Custom Skin** ou **JetEngine**) ou créer un **Shortcode PHP**.
+
+## 6. ⚡ Bonnes Pratiques & Performance
