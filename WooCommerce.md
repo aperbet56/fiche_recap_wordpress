@@ -164,6 +164,12 @@ Quelques points d'accroche fréquemment utilisés :
 
 - **Coût maîtrisé :** Pas de commission supplémentaire prélevée par WooCommerce sur vos ventes (hors frais bancaires).
 
+### ❌ Limites
+
+- **Maintenance :** Les mises à jour (WordPress, thème, plugins), les sauvegardes et la sécurité sont à votre charge.
+
+- **Performance :** Peut devenir lourd avec un très gros catalogue (> 10 000 produits) sans un hébergement optimisé et un bon système de cache.
+
 ## 13. 🔗 Ressources Utiles
 
 - [Site Officiel WooCommerce](https://woocommerce.com)
