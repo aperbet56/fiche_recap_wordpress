@@ -84,6 +84,8 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 
 WooCommerce repose massivement sur un système de **Hooks (Actions & Filtres)** permettant de modifier l'affichage sans écraser les fichiers du plugin.
 
+> ⚠️ **Bonne pratique :** Privilégier l'utilisation des **Hooks** (Actions et Filtres) dans le fichier `functions.php` plutôt que la surcharge brute des fichiers templates dès que possible.
+
 ### Ajouter un message sous le bouton "Ajouter au panier"
 
 ```php
