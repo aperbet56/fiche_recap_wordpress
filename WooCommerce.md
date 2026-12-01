@@ -13,3 +13,13 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 - **Tables de base de données optimisées (HPOS) :** Le _High-Performance Order Storage_ stocke désormais les commandes dans des tables dédiées (et non plus dans `wp_posts`), garantissant rapidité et scalabilité.
 
 - **Pages système générées automatiquement :** Boutique, Panier, Validation de commande (Checkout), Mon compte.
+
+## 2. 📦 Types de Produits Natifs
+
+| Type de produit                      | Usage principal                                                                                           | Exemple concret                                |
+| :----------------------------------- | :-------------------------------------------------------------------------------------------------------- | :--------------------------------------------- |
+| **Produit simple**                   | Article unique sans déclinaisons ni options.                                                              | Un livre, une tasse standard.                  |
+| **Produit variable**                 | Article décliné selon des **Attributs** (prix, stock et image propres à chaque variation).                | Un t-shirt (Tailles S/M/L + Couleurs).         |
+| **Produit groupé**                   | Collection de produits simples vendus ensemble sur une même fiche, mais achetables séparément.            | Un ensemble salon (canapé + fauteuil + table). |
+| **Produit externe / affilié**        | Article présenté sur votre site mais acheté ailleurs (redirection via URL).                               | Livre redirigé vers Amazon ou un partenaire.   |
+| **Options Virtuel / Téléchargeable** | Cases à cocher applicables aux produits simples/variables (désactive la livraison ou fournit un fichier). | Un e-book PDF, une prestation de conseil.      |
