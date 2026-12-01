@@ -35,3 +35,5 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 - **Taxes & TVA :** Calcul automatique selon l'adresse de facturation/livraison, gestion des taux standards et réduits (indispensable pour la conformité UE).
 
 - **Paiements de base :** Virement bancaire, chèque, paiement à la livraison (les passerelles CB/PayPal s'ajoutent via extensions gratuites officielles comme _Stripe_ ou _WooCommerce Payments_).
+
+### Extensions courantes (Écosystème officiel & tiers)
