@@ -154,7 +154,17 @@ Quelques points d'accroche fréquemment utilisés :
 - [ ] **Cache exclu** sur les pages dynamiques : `/panier/`, `/commande/`, `/mon-compte/`.
 - [ ] **Sauvegardes automatiques** quotidiennes (fichiers + base de données) actives.
 
-## 12. 🔗 Ressources Utiles
+## 12. ## ⚖️ Avantages & Limites
+
+### ✅ Avantages
+
+- **Propriété totale :** Vous êtes 100 % propriétaire de vos données et de votre code.
+
+- **Flexibilité :** Personnalisation illimitée via des thèmes (ex: _Storefront_, _Astra_, _GeneratePress_) et des hooks PHP.
+
+- **Coût maîtrisé :** Pas de commission supplémentaire prélevée par WooCommerce sur vos ventes (hors frais bancaires).
+
+## 13. 🔗 Ressources Utiles
 
 - [Site Officiel WooCommerce](https://woocommerce.com)
 - [Documentation Officielle (Anglais)](https://woocommerce.comdocumentation/)
