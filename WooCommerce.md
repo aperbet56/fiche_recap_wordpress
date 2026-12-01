@@ -4,7 +4,15 @@
 
 > **WooCommerce** est l'extension e-commerce open-source de référence pour WordPress. Elle transforme un site standard en une boutique en ligne complète capable de gérer des produits physiques, numériques, des abonnements et des réservations.
 
-## 1. 🚀 Installation Rapide
+## 1. 📋 Informations générales
+
+- **Type :** Extension (Plugin) WordPress
+- **Licence :** Open Source (GPLv3) - Gratuit de base
+- **Éditeur :** Automattic
+- **Technologies :** PHP, MySQL, JavaScript, HTML/CSS, REST API
+- **Cible :** PME, commerçants indépendants, créateurs, agences web
+
+## 2. 🚀 Installation Rapide
 
 1. Connectez-vous à votre tableau de bord **WordPress**.
 2. Allez dans **Extensions > Ajouter**.
@@ -12,7 +20,7 @@
 4. Cliquez sur **Installer maintenant**, puis sur **Activer**.
 5. Suivez l'**assistant de configuration** (adresse de la boutique, devise, types de produits, paiements).
 
-## 2. 🧩 Structure des Pages Créées par Défaut
+## 3. 🧩 Structure des Pages Créées par Défaut
 
 À l'activation, WooCommerce génère automatiquement 4 pages essentielles :
 
@@ -21,7 +29,7 @@
 - `Validation de la commande` (`/commander/`) : Tunnel d'achat (adresse, livraison, paiement).
 - `Mon compte` (`/mon-compte/`) : Espace client (historique des commandes, adresses, téléchargements).
 
-## 3. 🏗️ Architecture & Fonctionnement
+## 4. 🏗️ Architecture & Fonctionnement
 
 Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une **couche transactionnelle** complète à WordPress :
 
@@ -33,7 +41,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 
 - **Pages système générées automatiquement :** Boutique, Panier, Validation de commande (Checkout), Mon compte.
 
-## 4. 📦 Types de Produits Natifs
+## 5. 📦 Types de Produits Natifs
 
 | Type de produit                      | Usage principal                                                                                           | Exemple concret                                |
 | :----------------------------------- | :-------------------------------------------------------------------------------------------------------- | :--------------------------------------------- |
@@ -43,7 +51,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 | **Produit externe / affilié**        | Article présenté sur votre site mais acheté ailleurs (redirection via URL).                               | Livre redirigé vers Amazon ou un partenaire.   |
 | **Options Virtuel / Téléchargeable** | Cases à cocher applicables aux produits simples/variables (désactive la livraison ou fournit un fichier). | Un e-book PDF, une prestation de conseil.      |
 
-## ⚙️ 5. Écosystème & Fonctionnalités Clés
+## ⚙️ 6. Écosystème & Fonctionnalités Clés
 
 ### Ce qui est inclus gratuitement (Core)
 
@@ -65,7 +73,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 
 - **Intégration ACF :** Ajout de champs personnalisés techniques sur les fiches produits (ex: _Fiche technique PDF_, _Conseils d'entretien_, _Origine_).
 
-## 6. 🔌 Extensions (Plugins) Clés
+## 7. 🔌 Extensions (Plugins) Clés
 
 ### E-commerce & Paiement
 
@@ -87,7 +95,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 
 - **Sauvegardes :** [Ex: UpdraftPlus, BlogVault]
 
-## 7. 🛠️ Configuration & Spécificités Métier
+## 8. 🛠️ Configuration & Spécificités Métier
 
 - **Devise :** Euro (€) — TVA applicable ([Ex: 20% standard, gestion OSS pour l'UE]).
 
@@ -99,7 +107,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
   - `woocommerce_before_add_to_cart_button` : Ajout d'un champ personnalisé [préciser l'usage].
   - `woocommerce_thankyou` : Envoi des données de conversion vers [CRM / ERP].
 
-## 8. 💻 Développement & Snippets PHP Essentiels
+## 9. 💻 Développement & Snippets PHP Essentiels
 
 WooCommerce repose massivement sur un système de **Hooks (Actions & Filtres)** permettant de modifier l'affichage sans écraser les fichiers du plugin.
 
@@ -121,7 +129,7 @@ function custom_add_to_cart_text() {
 }
 ```
 
-## 9. 👨‍💻 Hooks Essentiels (Développeurs)
+## 10. 👨‍💻 Hooks Essentiels (Développeurs)
 
 > ⚠️ **Bonne pratique :** Privilégier l'utilisation des **Hooks** (Actions et Filtres) dans le fichier `functions.php` plutôt que la surcharge brute des fichiers templates dès que possible.
 
@@ -133,7 +141,7 @@ Quelques points d'accroche fréquemment utilisés :
 - `woocommerce_checkout_fields` (Filtre) : Modifier, ajouter ou supprimer des champs sur la page de commande.
 - `woocommerce_thankyou` (Action) : Exécuter du code après validation d'une commande (ex: suivi de conversion).
 
-## 10. 🚀 Bonnes Pratiques & Performance
+## 11. 🚀 Bonnes Pratiques & Performance
 
 1. **Activer HPOS :** Vérifier dans _WooCommerce > Réglages > Avancé > Fonctionnalités_ que le stockage haute performance des commandes est actif.
 2. **Gestion du cache :** Exclure impérativement les pages `Panier`, `Commande` et `Mon compte` de la mise en cache (WP Rocket, LiteSpeed, etc.).
@@ -145,7 +153,7 @@ Quelques points d'accroche fréquemment utilisés :
 - **Tâches Cron (Action Scheduler) :** Vérifier régulièrement l'onglet _WooCommerce > État > Actions planifiées_ pour s'assurer qu'aucune tâche n'est bloquée.
 - **Logs d'erreurs :** Consultables dans _WooCommerce > État > Journaux_.
 
-## 11. ✅ Checklist Avant Mise en Production
+## 12. ✅ Checklist Avant Mise en Production
 
 - [ ] **Mode Test désactivé** sur toutes les passerelles de paiement (Stripe, PayPal, etc.).
 - [ ] **Emails transactionnels** testés et personnalisés (logo, couleurs, expéditeur SMTP configuré).
@@ -154,7 +162,7 @@ Quelques points d'accroche fréquemment utilisés :
 - [ ] **Cache exclu** sur les pages dynamiques : `/panier/`, `/commande/`, `/mon-compte/`.
 - [ ] **Sauvegardes automatiques** quotidiennes (fichiers + base de données) actives.
 
-## 12. ## ⚖️ Avantages & Limites
+## 13. ## ⚖️ Avantages & Limites
 
 ### ✅ Avantages
 
@@ -170,7 +178,7 @@ Quelques points d'accroche fréquemment utilisés :
 
 - **Performance :** Peut devenir lourd avec un très gros catalogue (> 10 000 produits) sans un hébergement optimisé et un bon système de cache.
 
-## 13. 🔗 Ressources Utiles
+## 14. 🔗 Ressources Utiles
 
 - [Site Officiel WooCommerce](https://woocommerce.com)
 - [Documentation Officielle (Anglais)](https://woocommerce.comdocumentation/)
