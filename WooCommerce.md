@@ -153,3 +153,8 @@ Quelques points d'accroche fréquemment utilisés :
 - [ ] **TVA et frais de port** vérifiés avec des adresses de test (France, UE, Hors UE).
 - [ ] **Cache exclu** sur les pages dynamiques : `/panier/`, `/commande/`, `/mon-compte/`.
 - [ ] **Sauvegardes automatiques** quotidiennes (fichiers + base de données) actives.
+
+## 12. 🔗 Ressources Utiles
+
+- [Site Officiel WooCommerce](https://woocommerce.com)
+- [Documentation Officielle (Anglais)](https://woocommerce.comdocumentation/)
