@@ -11,6 +11,7 @@
 - **Éditeur :** Automattic
 - **Technologies :** PHP, MySQL, JavaScript, HTML/CSS, REST API
 - **Cible :** PME, commerçants indépendants, créateurs, agences web
+- **Modèle :** Auto-hébergé (nécessite un hébergement web et un nom de domaine)
 
 ## 2. 🚀 Installation Rapide
 
@@ -51,7 +52,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 | **Produit externe / affilié**        | Article présenté sur votre site mais acheté ailleurs (redirection via URL).                               | Livre redirigé vers Amazon ou un partenaire.   |
 | **Options Virtuel / Téléchargeable** | Cases à cocher applicables aux produits simples/variables (désactive la livraison ou fournit un fichier). | Un e-book PDF, une prestation de conseil.      |
 
-## ⚙️ 6. Écosystème & Fonctionnalités Clés
+## 6. ⚙️ Écosystème & Fonctionnalités Clés
 
 ### Ce qui est inclus gratuitement (Core)
 
