@@ -101,3 +101,9 @@ function custom_add_to_cart_text() {
     return 'Commander maintenant';
 }
 ```
+
+## 7. 🚀 Bonnes Pratiques & Performance
+
+1. **Activer HPOS :** Vérifier dans _WooCommerce > Réglages > Avancé > Fonctionnalités_ que le stockage haute performance des commandes est actif.
+2. **Gestion du cache :** Exclure impérativement les pages `Panier`, `Commande` et `Mon compte` de la mise en cache (WP Rocket, LiteSpeed, etc.).
+3. **Optimisation des scripts (`wc-ajax=get_refreshed_fragments`) :** Désactiver le rafraîchissement AJAX du mini-panier sur les pages non-marchandes (accueil, blog) pour accélérer le temps de chargement.
