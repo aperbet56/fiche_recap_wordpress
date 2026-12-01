@@ -1,5 +1,7 @@
 ## 📝 FICHE RECAPITULATIVE WOOCOMMERCE
 
+**Fiche récapitulative technique et fonctionnelle de la boutique en ligne propulsée par WordPress et WooCommerce.**
+
 > **WooCommerce** est l'extension e-commerce open-source de référence pour WordPress. Elle transforme un site standard en une boutique en ligne complète capable de gérer des produits physiques, numériques, des abonnements et des réservations.
 
 ## 1. 🏗️ Architecture & Fonctionnement
