@@ -37,3 +37,11 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 - **Paiements de base :** Virement bancaire, chèque, paiement à la livraison (les passerelles CB/PayPal s'ajoutent via extensions gratuites officielles comme _Stripe_ ou _WooCommerce Payments_).
 
 ### Extensions courantes (Écosystème officiel & tiers)
+
+- **WooCommerce Subscriptions :** Paiements récurrents et abonnements.
+
+- **WooCommerce Bookings :** Réservation de créneaux, rendez-vous ou locations.
+
+- **Intégration Elementor Pro (WooCommerce Builder) :** Permet de designer visuellement les modèles _Single Product_ et _Product Archive_ sans toucher au code.
+
+- **Intégration ACF :** Ajout de champs personnalisés techniques sur les fiches produits (ex: _Fiche technique PDF_, _Conseils d'entretien_, _Origine_).
