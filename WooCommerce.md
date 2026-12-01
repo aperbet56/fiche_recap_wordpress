@@ -109,3 +109,7 @@ function custom_add_to_cart_text() {
 3. **Optimisation des scripts (`wc-ajax=get_refreshed_fragments`) :** Désactiver le rafraîchissement AJAX du mini-panier sur les pages non-marchandes (accueil, blog) pour accélérer le temps de chargement.
 4. **Surcharge de templates :** Si une modification HTML est indispensable, copier le fichier depuis `wp-content/plugins/woocommerce/templates/` vers `wp-content/themes/votre-theme-enfant/woocommerce/`. Ne jamais modifier le plugin directement.
 5. **Conformité légale (France / UE) :** Afficher clairement les CGV (case à cocher obligatoire au tunnel d'achat), les délais de rétractation et les prix TTC.
+
+- **Fréquence des mises à jour :** Mensuelle (toujours tester sur l'environnement de staging avant la mise en production).
+- **Tâches Cron (Action Scheduler) :** Vérifier régulièrement l'onglet _WooCommerce > État > Actions planifiées_ pour s'assurer qu'aucune tâche n'est bloquée.
+- **Logs d'erreurs :** Consultables dans _WooCommerce > État > Journaux_.
