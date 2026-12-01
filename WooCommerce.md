@@ -67,3 +67,15 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 - **SEO :** [Ex: Yoast SEO, Rank Math]
 
 - **Sauvegardes :** [Ex: UpdraftPlus, BlogVault]
+
+## 5. 🛠️ Configuration & Spécificités Métier
+
+- **Devise :** Euro (€) — TVA applicable ([Ex: 20% standard, gestion OSS pour l'UE]).
+
+- **Types de produits :** [Ex: Produits simples, variables, téléchargeables, abonnements].
+
+- **Gestion des stocks :** Activée (notifications de stock faible à partir de `X` unités).
+
+- **Hooks & Filtres personnalisés :**
+  - `woocommerce_before_add_to_cart_button` : Ajout d'un champ personnalisé [préciser l'usage].
+  - `woocommerce_thankyou` : Envoi des données de conversion vers [CRM / ERP].
