@@ -92,3 +92,12 @@ function afficher_info_livraison() {
     echo '<p class="info-livraison">🚚 Expédié sous 24h depuis notre atelier en France.</p>';
 }
 ```
+
+### Modifier le texte du bouton "Ajouter au panier"
+
+```php
+add_filter( 'woocommerce_product_single_add_to_cart_text', 'custom_add_to_cart_text' );
+function custom_add_to_cart_text() {
+    return 'Commander maintenant';
+}
+```
