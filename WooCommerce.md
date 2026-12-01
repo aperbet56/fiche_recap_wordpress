@@ -57,3 +57,13 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 - **Expédition :** [Ex: Colissimo Officiel, Mondial Relay, Boxtal, Table Rate Shipping]
 
 - **Facturation :** [Ex: WooCommerce PDF Invoices & Packing Slips]
+
+### Performance, Sécurité & SEO
+
+- **Cache & Optimisation :** [Ex: WP Rocket, FlyingPress, LiteSpeed Cache]
+
+- **Sécurité :** [Ex: Wordfence, SecuPress]
+
+- **SEO :** [Ex: Yoast SEO, Rank Math]
+
+- **Sauvegardes :** [Ex: UpdraftPlus, BlogVault]
