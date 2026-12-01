@@ -158,3 +158,4 @@ Quelques points d'accroche fréquemment utilisés :
 
 - [Site Officiel WooCommerce](https://woocommerce.com)
 - [Documentation Officielle (Anglais)](https://woocommerce.comdocumentation/)
+- [Répertoire des extensions WordPress](https://wordpress.org)
