@@ -45,3 +45,15 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 - **Intégration Elementor Pro (WooCommerce Builder) :** Permet de designer visuellement les modèles _Single Product_ et _Product Archive_ sans toucher au code.
 
 - **Intégration ACF :** Ajout de champs personnalisés techniques sur les fiches produits (ex: _Fiche technique PDF_, _Conseils d'entretien_, _Origine_).
+
+## 4. 🔌 Extensions (Plugins) Clés
+
+### E-commerce & Paiement
+
+- **WooCommerce** : Cœur de la boutique.
+
+- **Passerelles de paiement :** [Ex: Stripe, PayPal Payments, Monetico, Alma]
+
+- **Expédition :** [Ex: Colissimo Officiel, Mondial Relay, Boxtal, Table Rate Shipping]
+
+- **Facturation :** [Ex: WooCommerce PDF Invoices & Packing Slips]
