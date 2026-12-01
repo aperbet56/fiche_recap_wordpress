@@ -27,3 +27,11 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 ## ⚙️ 3. Écosystème & Fonctionnalités Clés
 
 ### Ce qui est inclus gratuitement (Core)
+
+- **Gestion des stocks :** Alertes de stock faible, gestion des ruptures et commandes en réapprovisionnement (_backorders_).
+
+- **Livraison :** Zones d'expédition géographiques, tarifs forfaitaires, livraison gratuite (sous condition) et retrait en point de vente.
+
+- **Taxes & TVA :** Calcul automatique selon l'adresse de facturation/livraison, gestion des taux standards et réduits (indispensable pour la conformité UE).
+
+- **Paiements de base :** Virement bancaire, chèque, paiement à la livraison (les passerelles CB/PayPal s'ajoutent via extensions gratuites officielles comme _Stripe_ ou _WooCommerce Payments_).
