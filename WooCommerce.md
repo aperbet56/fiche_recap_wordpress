@@ -23,3 +23,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 | **Produit groupé**                   | Collection de produits simples vendus ensemble sur une même fiche, mais achetables séparément.            | Un ensemble salon (canapé + fauteuil + table). |
 | **Produit externe / affilié**        | Article présenté sur votre site mais acheté ailleurs (redirection via URL).                               | Livre redirigé vers Amazon ou un partenaire.   |
 | **Options Virtuel / Téléchargeable** | Cases à cocher applicables aux produits simples/variables (désactive la livraison ou fournit un fichier). | Un e-book PDF, une prestation de conseil.      |
+
+## ⚙️ 3. Écosystème & Fonctionnalités Clés
+
+### Ce qui est inclus gratuitement (Core)
