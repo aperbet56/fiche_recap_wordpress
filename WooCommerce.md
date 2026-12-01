@@ -83,3 +83,12 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 ## 6. 💻 Développement & Snippets PHP Essentiels
 
 WooCommerce repose massivement sur un système de **Hooks (Actions & Filtres)** permettant de modifier l'affichage sans écraser les fichiers du plugin.
+
+### Ajouter un message sous le bouton "Ajouter au panier"
+
+```php
+add_action( 'woocommerce_after_add_to_cart_button', 'afficher_info_livraison' );
+function afficher_info_livraison() {
+    echo '<p class="info-livraison">🚚 Expédié sous 24h depuis notre atelier en France.</p>';
+}
+```
