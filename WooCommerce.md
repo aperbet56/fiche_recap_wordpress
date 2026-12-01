@@ -127,3 +127,10 @@ Quelques points d'accroche fréquemment utilisés :
 - **Logs d'erreurs :** Consultables dans _WooCommerce > État > Journaux_.
 
 ## 9. ✅ Checklist Avant Mise en Production
+
+- [ ] **Mode Test désactivé** sur toutes les passerelles de paiement (Stripe, PayPal, etc.).
+- [ ] **Emails transactionnels** testés et personnalisés (logo, couleurs, expéditeur SMTP configuré).
+- [ ] **Pages légales** liées : CGV (obligatoire dans _Réglages > Avancé_), Mentions légales, Politique de confidentialité.
+- [ ] **TVA et frais de port** vérifiés avec des adresses de test (France, UE, Hors UE).
+- [ ] **Cache exclu** sur les pages dynamiques : `/panier/`, `/commande/`, `/mon-compte/`.
+- [ ] **Sauvegardes automatiques** quotidiennes (fichiers + base de données) actives.
