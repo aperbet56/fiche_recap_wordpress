@@ -125,3 +125,5 @@ Quelques points d'accroche fréquemment utilisés :
 - **Fréquence des mises à jour :** Mensuelle (toujours tester sur l'environnement de staging avant la mise en production).
 - **Tâches Cron (Action Scheduler) :** Vérifier régulièrement l'onglet _WooCommerce > État > Actions planifiées_ pour s'assurer qu'aucune tâche n'est bloquée.
 - **Logs d'erreurs :** Consultables dans _WooCommerce > État > Journaux_.
+
+## 9. ✅ Checklist Avant Mise en Production
