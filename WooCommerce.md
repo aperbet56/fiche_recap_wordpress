@@ -84,8 +84,6 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 
 WooCommerce repose massivement sur un système de **Hooks (Actions & Filtres)** permettant de modifier l'affichage sans écraser les fichiers du plugin.
 
-> ⚠️ **Bonne pratique :** Privilégier l'utilisation des **Hooks** (Actions et Filtres) dans le fichier `functions.php` plutôt que la surcharge brute des fichiers templates dès que possible.
-
 ### Ajouter un message sous le bouton "Ajouter au panier"
 
 ```php
@@ -104,7 +102,19 @@ function custom_add_to_cart_text() {
 }
 ```
 
-## 7. 🚀 Bonnes Pratiques & Performance
+## 7. 👨‍💻 Hooks Essentiels (Développeurs)
+
+> ⚠️ **Bonne pratique :** Privilégier l'utilisation des **Hooks** (Actions et Filtres) dans le fichier `functions.php` plutôt que la surcharge brute des fichiers templates dès que possible.
+
+Quelques points d'accroche fréquemment utilisés :
+
+- `woocommerce_before_main_content` / `woocommerce_after_main_content` : Structure globale des pages boutique.
+- `woocommerce_single_product_summary` : Contenu de la fiche produit (titre, prix, description courte, bouton ajout panier).
+- `woocommerce_before_add_to_cart_form` : Avant le formulaire d'ajout au panier.
+- `woocommerce_checkout_fields` (Filtre) : Modifier, ajouter ou supprimer des champs sur la page de commande.
+- `woocommerce_thankyou` (Action) : Exécuter du code après validation d'une commande (ex: suivi de conversion).
+
+## 8. 🚀 Bonnes Pratiques & Performance
 
 1. **Activer HPOS :** Vérifier dans _WooCommerce > Réglages > Avancé > Fonctionnalités_ que le stockage haute performance des commandes est actif.
 2. **Gestion du cache :** Exclure impérativement les pages `Panier`, `Commande` et `Mon compte` de la mise en cache (WP Rocket, LiteSpeed, etc.).
