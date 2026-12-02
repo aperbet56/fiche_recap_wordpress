@@ -165,7 +165,9 @@ Quelques points d'accroche fréquemment utilisés :
 - `woocommerce_currency_symbol` : Modifier le symbole de la devise.
 - `loop_shop_per_page` : Changer le nombre de produits affichés par page dans la boutique.
 
-## 11. 🚀 Bonnes Pratiques & Performances
+## 11. 🔄 Cycle de vie d'une commande (Statuts)
+
+## 12. 🚀 Bonnes Pratiques & Performances
 
 1. **Activer HPOS :** Vérifier dans _WooCommerce > Réglages > Avancé > Fonctionnalités_ que le stockage haute performance des commandes est actif.
 2. **Gestion du cache :** Exclure impérativement les pages `Panier`, `Commande` et `Mon compte` de la mise en cache (WP Rocket, LiteSpeed, etc.).
@@ -177,7 +179,7 @@ Quelques points d'accroche fréquemment utilisés :
 - **Tâches Cron (Action Scheduler) :** Vérifier régulièrement l'onglet _WooCommerce > État > Actions planifiées_ pour s'assurer qu'aucune tâche n'est bloquée.
 - **Logs d'erreurs :** Consultables dans _WooCommerce > État > Journaux_.
 
-## 12. ✅ Checklist Avant Mise en Production
+## 13. ✅ Checklist Avant Mise en Production
 
 - [ ] **Mode Test désactivé** sur toutes les passerelles de paiement (Stripe, PayPal, etc.).
 - [ ] **Emails transactionnels** testés et personnalisés (logo, couleurs, expéditeur SMTP configuré).
@@ -186,7 +188,7 @@ Quelques points d'accroche fréquemment utilisés :
 - [ ] **Cache exclu** sur les pages dynamiques : `/panier/`, `/commande/`, `/mon-compte/`.
 - [ ] **Sauvegardes automatiques** quotidiennes (fichiers + base de données) actives.
 
-## 13. ## ⚖️ Avantages & Limites
+## 14. ## ⚖️ Avantages & Limites
 
 ### ✅ Avantages
 
@@ -202,7 +204,7 @@ Quelques points d'accroche fréquemment utilisés :
 
 - **Performance :** Peut devenir lourd avec un très gros catalogue (> 10 000 produits) sans un hébergement optimisé et un bon système de cache.
 
-## 14. 🔗 Ressources Utiles
+## 15. 🔗 Ressources Utiles
 
 - [Site Officiel WooCommerce](https://woocommerce.com)
 - [Documentation Officielle (Anglais)](https://woocommerce.comdocumentation/)
