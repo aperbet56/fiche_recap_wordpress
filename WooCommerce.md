@@ -115,7 +115,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
   - `woocommerce_before_add_to_cart_button` : Ajout d'un champ personnalisé [préciser l'usage].
   - `woocommerce_thankyou` : Envoi des données de conversion vers [CRM / ERP].
 
-## 9. 💻 Développement & Snippets PHP Essentiels
+## 9. 💻 Développement & Snippets PHP Essentiels (à placer dans `functions.php`)
 
 WooCommerce repose massivement sur un système de **Hooks (Actions & Filtres)** permettant de modifier l'affichage sans écraser les fichiers du plugin.
 
