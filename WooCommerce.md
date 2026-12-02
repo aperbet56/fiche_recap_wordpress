@@ -151,6 +151,13 @@ Quelques points d'accroche fréquemment utilisés :
 
 ### Actions (Ajouter du contenu)
 
+- `woocommerce_before_main_content` : Avant le contenu principal.
+- `woocommerce_before_single_product_summary` : Avant le résumé produit (souvent utilisé pour les badges/galerie).
+- `woocommerce_single_product_summary` : Dans la colonne de droite de la fiche produit (titre, prix, bouton d'ajout).
+- `woocommerce_after_add_to_cart_button` : Juste après le bouton "Ajouter au panier".
+- `woocommerce_before_checkout_form` : En haut de la page de paiement.
+- `woocommerce_thankyou` : Sur la page de confirmation de commande (idéal pour les pixels de tracking).
+
 ## 11. 🚀 Bonnes Pratiques & Performance
 
 1. **Activer HPOS :** Vérifier dans _WooCommerce > Réglages > Avancé > Fonctionnalités_ que le stockage haute performance des commandes est actif.
