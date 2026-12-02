@@ -41,6 +41,18 @@
 
 Pour personnaliser l'affichage sans modifier le cœur du plugin, créez un dossier `woocommerce/` dans votre thème enfant et copiez-y les fichiers depuis `wp-content/plugins/woocommerce/templates/`.
 
+```text
+mon-theme-enfant/
+├── style.css
+├── functions.php
+└── woocommerce/
+    ├── archive-product.php      # Page boutique / catégories
+    ├── single-product.php       # Page fiche produit
+    ├── cart/                    # Templates du panier
+    ├── checkout/                # Templates de commande
+    └── emails/                  # Templates des e-mails transactionnels
+```
+
 ## 5. 🏗️ Architecture & Fonctionnement
 
 Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une **couche transactionnelle** complète à WordPress :
