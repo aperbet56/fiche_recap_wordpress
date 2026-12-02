@@ -217,6 +217,8 @@ Quelques points d'accroche fréquemment utilisés :
 
 - **SEO puissant :** Bénéficie nativement de la structure éditoriale de WordPress.
 
+- **Communauté massive :** Documentation abondante et nombreux développeurs disponibles.
+
 ### ❌ Limites
 
 - **Maintenance :** Les mises à jour (WordPress, thème, plugins), les sauvegardes et la sécurité sont à votre charge.
