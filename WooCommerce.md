@@ -167,6 +167,14 @@ Quelques points d'accroche fréquemment utilisés :
 
 ## 11. 🔄 Cycle de vie d'une commande (Statuts)
 
+1. **Pending payment (En attente de paiement)** : Commande reçue, non payée.
+2. **Failed (Échouée)** : Paiement refusé ou échoué.
+3. **Processing (En cours)** : Paiement reçu et stock réduit. En attente d'expédition.
+4. **Completed (Terminée)** : Commande expédiée et finalisée.
+5. **On-Hold (En attente)** : En attente de validation manuelle (ex: virement bancaire).
+6. **Cancelled (Annulée)** : Annulée par l'admin ou le client.
+7. **Refunded (Remboursée)** : Remboursée par l'admin.
+
 ## 12. 🚀 Bonnes Pratiques & Performances
 
 1. **Activer HPOS :** Vérifier dans _WooCommerce > Réglages > Avancé > Fonctionnalités_ que le stockage haute performance des commandes est actif.
