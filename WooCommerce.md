@@ -167,6 +167,11 @@ Quelques points d'accroche fréquemment utilisés :
 
 ## 11. 🛠️ WP-CLI pour WooCommerce
 
+- **Lister les produits :** `wp wc product list --user=admin`
+- **Générer des produits de test :** `wp wc product generate 10 --user=admin`
+- **Vider le cache des transients WooCommerce :** `wp wc tool run clear_transients --user=admin`
+- **Mettre à jour la base de données WC :** `wp wc update`
+
 ## 12. 🔄 Cycle de vie d'une commande (Statuts)
 
 1. **Pending payment (En attente de paiement)** : Commande reçue, non payée.
