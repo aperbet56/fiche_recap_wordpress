@@ -158,6 +158,8 @@ Quelques points d'accroche fréquemment utilisés :
 - `woocommerce_before_checkout_form` : En haut de la page de paiement.
 - `woocommerce_thankyou` : Sur la page de confirmation de commande (idéal pour les pixels de tracking).
 
+### Filtres (Modifier des données)
+
 ## 11. 🚀 Bonnes Pratiques & Performance
 
 1. **Activer HPOS :** Vérifier dans _WooCommerce > Réglages > Avancé > Fonctionnalités_ que le stockage haute performance des commandes est actif.
