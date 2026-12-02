@@ -160,7 +160,12 @@ Quelques points d'accroche fréquemment utilisés :
 
 ### Filtres (Modifier des données)
 
-## 11. 🚀 Bonnes Pratiques & Performance
+- `woocommerce_product_tabs` : Ajouter, supprimer ou réorganiser les onglets de la fiche produit.
+- `woocommerce_checkout_fields` : Personnaliser les champs du formulaire de commande.
+- `woocommerce_currency_symbol` : Modifier le symbole de la devise.
+- `loop_shop_per_page` : Changer le nombre de produits affichés par page dans la boutique.
+
+## 11. 🚀 Bonnes Pratiques & Performances
 
 1. **Activer HPOS :** Vérifier dans _WooCommerce > Réglages > Avancé > Fonctionnalités_ que le stockage haute performance des commandes est actif.
 2. **Gestion du cache :** Exclure impérativement les pages `Panier`, `Commande` et `Mon compte` de la mise en cache (WP Rocket, LiteSpeed, etc.).
