@@ -149,6 +149,8 @@ Quelques points d'accroche fréquemment utilisés :
 - `woocommerce_checkout_fields` (Filtre) : Modifier, ajouter ou supprimer des champs sur la page de commande.
 - `woocommerce_thankyou` (Action) : Exécuter du code après validation d'une commande (ex: suivi de conversion).
 
+### Actions (Ajouter du contenu)
+
 ## 11. 🚀 Bonnes Pratiques & Performance
 
 1. **Activer HPOS :** Vérifier dans _WooCommerce > Réglages > Avancé > Fonctionnalités_ que le stockage haute performance des commandes est actif.
