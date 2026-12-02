@@ -197,7 +197,7 @@ Quelques points d'accroche fréquemment utilisés :
 ## 14. ✅ Checklist Avant Mise en Production
 
 - [ ] **Tester un tunnel d'achat complet** (de l'ajout au panier jusqu'à la réception de l'e-mail).
-- [ ] **Mode Test désactivé** sur toutes les passerelles de paiement (Stripe, PayPal, etc.).
+- [ ] **Mode Test désactivé Sandbox / Test** sur toutes les passerelles de paiement (Stripe, PayPal, etc.).
 - [ ] **Emails transactionnels** testés et personnalisés (logo, couleurs, expéditeur SMTP configuré).
 - [ ] **Pages légales** liées : CGV (obligatoire dans _Réglages > Avancé_), Mentions légales, Politique de confidentialité.
 - [ ] **TVA et frais de port** vérifiés avec des adresses de test (France, UE, Hors UE).
@@ -215,11 +215,15 @@ Quelques points d'accroche fréquemment utilisés :
 
 - **Coût maîtrisé :** Pas de commission supplémentaire prélevée par WooCommerce sur vos ventes (hors frais bancaires).
 
+- **SEO puissant :** Bénéficie nativement de la structure éditoriale de WordPress.
+
 ### ❌ Limites
 
 - **Maintenance :** Les mises à jour (WordPress, thème, plugins), les sauvegardes et la sécurité sont à votre charge.
 
 - **Performance :** Peut devenir lourd avec un très gros catalogue (> 10 000 produits) sans un hébergement optimisé et un bon système de cache.
+
+- **Coûts cachés :** L'accumulation d'extensions premium peut vite faire monter le budget annuel.
 
 ## 16. 🔗 Ressources Utiles
 
