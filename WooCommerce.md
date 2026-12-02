@@ -37,7 +37,9 @@
 | Mon Compte          | `[woocommerce_my_account]`     |
 | Suivi de commande   | `[woocommerce_order_tracking]` |
 
-## 4. 🏗️ Architecture & Fonctionnement
+## 4. 📁 Structure d'un thème compatible
+
+## 5. 🏗️ Architecture & Fonctionnement
 
 Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une **couche transactionnelle** complète à WordPress :
 
@@ -49,7 +51,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 
 - **Pages système générées automatiquement :** Boutique, Panier, Validation de commande (Checkout), Mon compte.
 
-## 5. 📦 Types de Produits Natifs
+## 6. 📦 Types de Produits Natifs
 
 | Type de produit                      | Usage principal                                                                                           | Exemple concret                                |
 | :----------------------------------- | :-------------------------------------------------------------------------------------------------------- | :--------------------------------------------- |
@@ -59,7 +61,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 | **Produit externe / affilié**        | Article présenté sur votre site mais acheté ailleurs (redirection via URL).                               | Livre redirigé vers Amazon ou un partenaire.   |
 | **Options Virtuel / Téléchargeable** | Cases à cocher applicables aux produits simples/variables (désactive la livraison ou fournit un fichier). | Un e-book PDF, une prestation de conseil.      |
 
-## 6. ⚙️ Écosystème & Fonctionnalités Clés
+## 7. ⚙️ Écosystème & Fonctionnalités Clés
 
 ### Ce qui est inclus gratuitement (Core)
 
@@ -81,7 +83,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 
 - **Intégration ACF :** Ajout de champs personnalisés techniques sur les fiches produits (ex: _Fiche technique PDF_, _Conseils d'entretien_, _Origine_).
 
-## 7. 🔌 Extensions (Plugins) Clés
+## 8. 🔌 Extensions (Plugins) Clés
 
 ### E-commerce & Paiement
 
@@ -103,7 +105,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
 
 - **Sauvegardes :** [Ex: UpdraftPlus, BlogVault]
 
-## 8. 🛠️ Configuration & Spécificités Métier
+## 9. 🛠️ Configuration & Spécificités Métier
 
 - **Devise :** Euro (€) — TVA applicable ([Ex: 20% standard, gestion OSS pour l'UE]).
 
@@ -115,7 +117,7 @@ Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une *
   - `woocommerce_before_add_to_cart_button` : Ajout d'un champ personnalisé [préciser l'usage].
   - `woocommerce_thankyou` : Envoi des données de conversion vers [CRM / ERP].
 
-## 9. 💻 Développement & Snippets PHP Essentiels (à placer dans `functions.php`)
+## 10. 💻 Développement & Snippets PHP Essentiels (à placer dans `functions.php`)
 
 WooCommerce repose massivement sur un système de **Hooks (Actions & Filtres)** permettant de modifier l'affichage sans écraser les fichiers du plugin.
 
@@ -137,7 +139,7 @@ function custom_add_to_cart_text() {
 }
 ```
 
-## 10. 👨‍💻 Hooks Essentiels (Développeurs)
+## 11. 👨‍💻 Hooks Essentiels (Développeurs)
 
 > ⚠️ **Bonne pratique :** Privilégier l'utilisation des **Hooks** (Actions et Filtres) dans le fichier `functions.php` plutôt que la surcharge brute des fichiers templates dès que possible.
 
@@ -165,14 +167,14 @@ Quelques points d'accroche fréquemment utilisés :
 - `woocommerce_currency_symbol` : Modifier le symbole de la devise.
 - `loop_shop_per_page` : Changer le nombre de produits affichés par page dans la boutique.
 
-## 11. 🛠️ WP-CLI pour WooCommerce
+## 12. 🛠️ WP-CLI pour WooCommerce
 
 - **Lister les produits :** `wp wc product list --user=admin`
 - **Générer des produits de test :** `wp wc product generate 10 --user=admin`
 - **Vider le cache des transients WooCommerce :** `wp wc tool run clear_transients --user=admin`
 - **Mettre à jour la base de données WC :** `wp wc update`
 
-## 12. 🔄 Cycle de vie d'une commande (Statuts)
+## 13. 🔄 Cycle de vie d'une commande (Statuts)
 
 1. **Pending payment (En attente de paiement)** : Commande reçue, non payée.
 2. **Failed (Échouée)** : Paiement refusé ou échoué.
@@ -182,7 +184,7 @@ Quelques points d'accroche fréquemment utilisés :
 6. **Cancelled (Annulée)** : Annulée par l'admin ou le client.
 7. **Refunded (Remboursée)** : Remboursée par l'admin.
 
-## 13. 🚀 Bonnes Pratiques & Performances
+## 14. 🚀 Bonnes Pratiques & Performances
 
 1. **Activer HPOS :** Vérifier dans _WooCommerce > Réglages > Avancé > Fonctionnalités_ que le stockage haute performance des commandes est actif.
 2. **Gestion du cache :** Exclure impérativement les pages `Panier`, `Commande` et `Mon compte` de la mise en cache (WP Rocket, LiteSpeed, etc.).
@@ -194,7 +196,7 @@ Quelques points d'accroche fréquemment utilisés :
 - **Tâches Cron (Action Scheduler) :** Vérifier régulièrement l'onglet _WooCommerce > État > Actions planifiées_ pour s'assurer qu'aucune tâche n'est bloquée.
 - **Logs d'erreurs :** Consultables dans _WooCommerce > État > Journaux_.
 
-## 14. ✅ Checklist Avant Mise en Production
+## 15. ✅ Checklist Avant Mise en Production
 
 - [ ] **Tester un tunnel d'achat complet** (de l'ajout au panier jusqu'à la réception de l'e-mail).
 - [ ] **Mode Test désactivé Sandbox / Test** sur toutes les passerelles de paiement (Stripe, PayPal, etc.).
@@ -205,7 +207,7 @@ Quelques points d'accroche fréquemment utilisés :
 - [ ] **Sauvegardes automatiques** quotidiennes (fichiers + base de données) actives.
 - [ ] **Désactiver l'option _"Demander aux moteurs de recherche de ne pas indexer ce site"_ dans WordPress**.
 
-## 15. ## ⚖️ Avantages & Limites
+## 16. ## ⚖️ Avantages & Limites
 
 ### ✅ Avantages
 
@@ -227,7 +229,7 @@ Quelques points d'accroche fréquemment utilisés :
 
 - **Coûts cachés :** L'accumulation d'extensions premium peut vite faire monter le budget annuel.
 
-## 16. 🔗 Ressources Utiles
+## 17. 🔗 Ressources Utiles
 
 - [Site Officiel WooCommerce](https://woocommerce.com)
 - [Documentation Officielle (Anglais)](https://woocommerce.comdocumentation/)
