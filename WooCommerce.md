@@ -30,6 +30,13 @@
 - `Validation de la commande` (`/commander/`) : Tunnel d'achat (adresse, livraison, paiement).
 - `Mon compte` (`/mon-compte/`) : Espace client (historique des commandes, adresses, téléchargements).
 
+| Page                | Shortcode                      |
+| :------------------ | :----------------------------- |
+| Panier              | `[woocommerce_cart]`           |
+| Commande (Checkout) | `[woocommerce_checkout]`       |
+| Mon Compte          | `[woocommerce_my_account]`     |
+| Suivi de commande   | `[woocommerce_order_tracking]` |
+
 ## 4. 🏗️ Architecture & Fonctionnement
 
 Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une **couche transactionnelle** complète à WordPress :
