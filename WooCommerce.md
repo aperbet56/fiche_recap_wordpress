@@ -55,6 +55,20 @@ mon-theme-enfant/
 
 ## 5. 🏗️ Architecture & Fonctionnement
 
+### Caractéristiques principales
+
+- **Types de produits** : Simples, variables (tailles, couleurs), groupés, affiliés/externes, virtuels et téléchargeables.
+
+- **Gestion des stocks** : Suivi automatique des quantités, alertes de stock faible et gestion des commandes en attente (_backorders_).
+
+- **Paiements intégrés** : Virements bancaires, chèques, paiement à la livraison, ainsi que des passerelles tierces (Stripe, PayPal, WooPayments, etc.).
+
+- **Expédition** : Configuration de zones de livraison, tarifs forfaitaires, livraison gratuite et calcul en temps réel via extensions.
+
+- **Fiscalité** : Calcul automatique de la TVA et des taxes selon la localisation du client ou de la boutique.
+
+- **Rapports et analyses** : Tableaux de bord détaillés sur les ventes, les revenus nets, les commandes et les produits populaires.
+
 Contrairement à un thème ou un constructeur de pages, WooCommerce ajoute une **couche transactionnelle** complète à WordPress :
 
 - **Types de publications (CPT) dédiés :** `product` (Produits), `shop_order` (Commandes), `shop_coupon` (Codes promo).
