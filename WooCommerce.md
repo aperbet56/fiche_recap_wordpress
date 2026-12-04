@@ -226,6 +226,9 @@ wp wc tool run clear_transients --user=admin
 
 # Régénérer les miniatures des produits
 wp media regenerate --yes
+
+# Lister les extensions actives
+wp plugin list --status=active
 ```
 
 ## 13. 🔄 Cycle de vie d'une commande (Statuts)
