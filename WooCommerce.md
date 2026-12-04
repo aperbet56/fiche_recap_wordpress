@@ -220,6 +220,9 @@ wp wc update
 
 # Lister les produits
 wp wc product list --user=admin
+
+# Vider les sessions clients expirées
+wp wc tool run clear_transients --user=admin
 ```
 
 ## 13. 🔄 Cycle de vie d'une commande (Statuts)
