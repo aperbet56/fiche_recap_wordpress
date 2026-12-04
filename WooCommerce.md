@@ -202,6 +202,17 @@ Quelques points d'accroche fréquemment utilisés :
 - **Vider le cache des transients WooCommerce :** `wp wc tool run clear_transients --user=admin`
 - **Mettre à jour la base de données WC :** `wp wc update`
 
+```bash
+# Installer et activer WooCommerce
+wp plugin install woocommerce --activate
+
+# Mettre à jour la base de données WooCommerce après une mise à jour
+wp wc update
+
+# Lister les produits
+wp wc product list --user=admin
+```
+
 ## 13. 🔄 Cycle de vie d'une commande (Statuts)
 
 1. **Pending payment (En attente de paiement)** : Commande reçue, non payée.
