@@ -12,6 +12,7 @@
 - **Technologies :** PHP, MySQL, JavaScript, HTML/CSS, REST API
 - **Cible :** PME, commerçants indépendants, créateurs, agences web
 - **Modèle :** Auto-hébergé (nécessite un hébergement web et un nom de domaine)
+- **Prérequis :** WordPress installé, certificat SSL (HTTPS) recommandé
 
 ## 2. 🚀 Installation Rapide
 
