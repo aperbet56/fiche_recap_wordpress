@@ -21,6 +21,8 @@
 4. Cliquez sur **Installer maintenant**, puis sur **Activer**.
 5. Suivez l'**assistant de configuration** (adresse de la boutique, devise, types de produits, paiements).
 
+### Étapes de Démarrage Rapide
+
 ## 3. 🧩 Structure des Pages Créées par Défaut
 
 À l'activation, WooCommerce génère automatiquement 4 pages essentielles :
