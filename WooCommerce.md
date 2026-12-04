@@ -249,6 +249,7 @@ wp wc tool run clear_transients --user=admin
 
 ## 15. ✅ Checklist Avant Mise en Production
 
+- [ ] **Activer le certificat SSL (HTTPS)**
 - [ ] **Tester un tunnel d'achat complet** (de l'ajout au panier jusqu'à la réception de l'e-mail).
 - [ ] **Mode Test désactivé Sandbox / Test** sur toutes les passerelles de paiement (Stripe, PayPal, etc.).
 - [ ] **Emails transactionnels** testés et personnalisés (logo, couleurs, expéditeur SMTP configuré).
