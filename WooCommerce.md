@@ -23,6 +23,12 @@
 
 ### Étapes de Démarrage Rapide
 
+1. Installer et activer le plugin **WooCommerce** depuis le répertoire WordPress.
+2. Suivre l'**assistant de configuration** (adresse, devise, secteur, types de produits).
+3. Configurer les **moyens de paiement** et les **zones de livraison**.
+4. Créer les **pages légales obligatoires** (CGV, Mentions légales, Politique de confidentialité).
+5. Ajouter les **premiers produits** et passer une commande test en mode _Sandbox_ (test).
+
 ## 3. 🧩 Structure des Pages Créées par Défaut
 
 À l'activation, WooCommerce génère automatiquement 4 pages essentielles :
