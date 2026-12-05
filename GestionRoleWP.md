@@ -76,7 +76,7 @@ WordPress propose par défaut plusieurs rôles utilisateur :
 | Contributeur   | Rédige des articles sans pouvoir les publier         |
 | Abonné         | Peut seulement lire et commenter                     |
 
-Source : [Documentation officielle des rôles](https://wordpress.org/documentation/article/roles-and-capabilities/)
+Source : 👉 [Documentation officielle des rôles](https://wordpress.org/documentation/article/roles-and-capabilities/)
 
 ### A. Rôles Natifs Modifiés
 
