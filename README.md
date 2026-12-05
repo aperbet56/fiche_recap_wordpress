@@ -300,3 +300,4 @@ add_filter( 'excerpt_length', 'modifier_longueur_extrait' );
 
 - 🔗 [Documentation officielle WordPress](https://wordpress.org/documentation/)
 - 🔗 [Gutenberg – WPMarmite](https://wpmarmite.com/en/wordpress/gutenberg/)
+- 🔗 [Hooks WordPress – Developer doc](https://developer.wordpress.org/plugins/hooks/)
