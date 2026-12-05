@@ -287,8 +287,9 @@ wp plugin list --status=active
 
 - **Coûts cachés :** L'accumulation d'extensions premium peut vite faire monter le budget annuel.
 
-## 17. 🔗 Ressources Utiles
+## 17. 📚 Ressources Utiles
 
-- [Site Officiel WooCommerce](https://woocommerce.com)
-- [Documentation Officielle (Anglais)](https://woocommerce.comdocumentation/)
-- [Répertoire des extensions WordPress](https://wordpress.org)
+- 🔗 [Site Officiel WooCommerce](https://woocommerce.com)
+- 🔗 [Documentation Officielle (Anglais)](https://woocommerce.comdocumentation/)
+- 🔗 [Répertoire des extensions WordPress](https://wordpress.org)
+- 🔗 [WooCommerce Setup Wizarde](https://woocommerce.com/document/woocommerce-setup-wizard/)
