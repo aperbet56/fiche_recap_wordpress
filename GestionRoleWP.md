@@ -215,3 +215,4 @@ register_deactivation_hook( __FILE__, 'mon_plugin_supprimer_role' );
 
 - 🔗 **Documentation officielle :** [WordPress Roles and Capabilities](https://wordpress.org)
 - 🔗 [Plugin Members – WordPress](https://developer.wordpress.org/plugins/intro/)
+- 🔗 [Créer un rôle personnalisé – nettsmed.no](https://nettsmed.no/creating-custom-user-role-inwordpress/#example-1-adding-a-author-pro-custom-user-role-in-word-press)
