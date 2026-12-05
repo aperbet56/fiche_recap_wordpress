@@ -295,3 +295,8 @@ add_filter( 'excerpt_length', 'modifier_longueur_extrait' );
 - **Maintenance requise** : Les mises à jour régulières sont indispensables pour éviter les bugs.
 - **Vulnérabilité** : Étant le plus utilisé, c'est la cible principale des pirates (nécessite une bonne sécurisation).
 - **Performances** : Un abus de plugins ou un thème mal codé peut gravement ralentir le site.
+
+## 📚 Ressources utiles
+
+- 🔗 [Documentation officielle WordPress](https://wordpress.org/documentation/)
+- 🔗 [Gutenberg – WPMarmite](https://wpmarmite.com/en/wordpress/gutenberg/)
