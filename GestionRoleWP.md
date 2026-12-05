@@ -68,6 +68,14 @@ _(Adapter cette section selon les rôles créés sur votre site)_
 
 WordPress propose par défaut plusieurs rôles utilisateur :
 
+| Rôle           | Capacités principales                                |
+| -------------- | ---------------------------------------------------- |
+| Administrateur | Tous les droits, y compris l'installation de plugins |
+| Éditeur        | Gère tous les articles, y compris ceux des autres    |
+| Auteur         | Gère uniquement ses propres articles                 |
+| Contributeur   | Rédige des articles sans pouvoir les publier         |
+| Abonné         | Peut seulement lire et commenter                     |
+
 ### A. Rôles Natifs Modifiés
 
 - **Administrateur (`administrator`)** : Accès total. _Ne jamais retirer ses capacités critiques._
