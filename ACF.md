@@ -73,10 +73,13 @@ ACF et Elementor Pro fonctionnent ensemble sans avoir besoin de coder grâce aux
 
 4. **Ne pas surcharger** : Ne créez pas de champs ACF pour des éléments purement esthétiques qui relèvent du design (couleurs de bordure, marges) ; réservez ACF aux **données métier**.
 
-## 7. 🔗 Ressources Officielles
+## 7. 📚 Ressources Utiles
 
 Plus de 10 ans de contribution active de la part de la communauté et un engagement permanent pour optimiser la documentation implique vous que vous serez en mesure de trouver les conseils dont vous avez besoin pour construire ce que vous voulez.
 
-- [Documentation Officielle ACF](https://advancedcustomfields.com)
-- [Référence des Types de Champs](https://advancedcustomfields.com#field-types)
-- [Intégration ACF & Elementor (Guide Officiel)](https://elementor.com)
+- 🔗 [Documentation Officielle ACF](https://advancedcustomfields.com)
+- 🔗 [Référence des Types de Champs](https://advancedcustomfields.com#field-types)
+- 🔗 [Intégration ACF & Elementor (Guide Officiel)](https://elementor.com)
+- 🔗 [Documentation Custom Post Types](https://learn.wordpress.org/lesson/custom-post-types/)
+- 🔗 [Shortcodes – WordPress](https://developer.wordpress.org/reference/functions/add_shortcode/)
+- 🔗 [ACF – Récupérer les données](https://www.advancedcustomfields.com/resources/get_field/)
