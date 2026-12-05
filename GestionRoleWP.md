@@ -66,6 +66,8 @@ Pour un client qui doit gérer le contenu sans casser le site :
 
 _(Adapter cette section selon les rôles créés sur votre site)_
 
+WordPress propose par défaut plusieurs rôles utilisateur :
+
 ### A. Rôles Natifs Modifiés
 
 - **Administrateur (`administrator`)** : Accès total. _Ne jamais retirer ses capacités critiques._
