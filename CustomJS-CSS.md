@@ -24,6 +24,8 @@ Idéal pour des ajustements CSS rapides et légers (ne fonctionne pas pour le Ja
 
 La méthode la plus propre et performante pour éviter d'alourdir la base de données et conserver vos modifications lors des mises à jour du thème parent.
 
+👉 [Créer un thème enfant WordPress](https://developer.wordpress.org/themes/advanced-topics/child-themes/)
+
 ### Via une Extension dédiée
 
 Pratique si vous n'avez pas de thème enfant ou si vous changez souvent de thème.
